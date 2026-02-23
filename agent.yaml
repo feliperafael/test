@@ -1,0 +1,40 @@
+name: test
+version: 0.1.0
+description: ""
+author: "feliperafael"
+license: MIT
+repository: "https://github.com/feliperafael/test"
+
+runtime:
+  framework: raw
+  python: ">=3.10"
+  entrypoint: src/agent.py
+  function: run
+  packages: []
+
+credentials: []
+
+capabilities: []
+
+interface:
+  input:
+    types:
+      - text
+    schema:
+      type: object
+      properties:
+        content:
+          type: string
+      required:
+        - content
+  output:
+    type: json
+    schema:
+      type: object
+
+protocols:
+  mcp: false
+  a2a: false
+  streaming: false
+
+maturity: alpha
